@@ -1,0 +1,25 @@
+# 私密信息
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+credentials.*
+_private/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 运行时
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
